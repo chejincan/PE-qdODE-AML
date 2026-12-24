@@ -1,0 +1,196 @@
+{
+  "table1_ablation": {
+    "LASSO-qdODE (Cyclic BCD)": {
+      "n_perms": 25,
+      "tau_mean": 0.918,
+      "tau_min": 0.788,
+      "jac3": 0.74,
+      "max_diff": 0.966,
+      "first_out": 1.843,
+      "last_out": 1.383,
+      "node_auc": 0.476,
+      "cluster_auc": 0.498,
+      "runtime_ms": 2216.0
+    },
+    "LASSO-qdODE (Rand-BCD)": {
+      "n_perms": 10,
+      "tau_mean": 0.942,
+      "tau_min": 0.9,
+      "jac3": 0.822,
+      "max_diff": 0.421,
+      "first_out": 2.525,
+      "last_out": 1.281,
+      "node_auc": 0.478,
+      "cluster_auc": 0.498,
+      "runtime_ms": 1806.3
+    },
+    "PE-qdODE (Cyclic BCD)": {
+      "n_perms": 10,
+      "tau_mean": 1.0,
+      "tau_min": 1.0,
+      "jac3": 1.0,
+      "max_diff": 0.00182,
+      "first_out": 1.91,
+      "last_out": 1.724,
+      "node_auc": 0.557,
+      "cluster_auc": 0.562,
+      "runtime_ms": 6204.3
+    },
+    "PE-qdODE (FISTA, gamma=0)": {
+      "n_perms": 25,
+      "tau_mean": 1.0,
+      "tau_min": 1.0,
+      "jac3": 1.0,
+      "max_diff": 1.72e-14,
+      "first_out": 1.844,
+      "last_out": 1.762,
+      "node_auc": 0.557,
+      "cluster_auc": 0.562,
+      "runtime_ms": 208.8
+    },
+    "PE-qdODE-Lap (FISTA, gamma=0.25)": {
+      "n_perms": 25,
+      "tau_mean": 1.0,
+      "tau_min": 1.0,
+      "jac3": 1.0,
+      "max_diff": 1.24e-14,
+      "first_out": 1.83,
+      "last_out": 1.805,
+      "node_auc": 0.553,
+      "cluster_auc": 0.573,
+      "runtime_ms": 214.7
+    }
+  },
+  "collinearity_sweep": {
+    "rho": [
+      0.8,
+      0.9,
+      0.95,
+      0.99,
+      0.998
+    ],
+    "bcd_tau": [
+      1.0,
+      1.0,
+      0.9938997821350762,
+      0.9381263616557737,
+      0.9184118104563285
+    ],
+    "pe_tau": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "bcd_auc": [
+      0.6708921222810111,
+      0.6369415049970606,
+      0.6226263962375074,
+      0.5252718988830101,
+      0.476469723691946
+    ],
+    "pe_auc": [
+      0.6643151087595534,
+      0.6175044091710757,
+      0.5953483245149912,
+      0.5553350970017636,
+      0.5529100529100528
+    ]
+  },
+  "nhanes_stats": {
+    "n_samples": 9349,
+    "bcd_tau": 1.0,
+    "bcd_jac5": 1.0,
+    "bcd_maxdiff": 5.373579359257974e-11,
+    "pe_tau": 1.0,
+    "pe_jac5": 1.0,
+    "pe_maxdiff": 3.2612801348363973e-16,
+    "top5_bcd_fwd": [
+      "Rothia",
+      "Actinomyces",
+      "Corynebacterium",
+      "Bergeyella",
+      "Actinobacillus"
+    ],
+    "top5_bcd_rev": [
+      "Rothia",
+      "Actinomyces",
+      "Corynebacterium",
+      "Bergeyella",
+      "Actinobacillus"
+    ],
+    "top5_pe_fwd": [
+      "Rothia",
+      "Actinomyces",
+      "Veillonella",
+      "Streptococcus",
+      "Prevotella_7"
+    ],
+    "top5_pe_rev": [
+      "Rothia",
+      "Actinomyces",
+      "Veillonella",
+      "Streptococcus",
+      "Prevotella_7"
+    ]
+  },
+  "nhanes_top8": [
+    {
+      "genus": "Rothia",
+      "bcd_fwd": 7.922222400585719,
+      "bcd_rev": 7.922222400675,
+      "pe_fwd": 1.488987450870421,
+      "pe_rev": 1.4889874508704206
+    },
+    {
+      "genus": "Actinomyces",
+      "bcd_fwd": 0.3426423224971492,
+      "bcd_rev": 0.342642322498708,
+      "pe_fwd": 1.1847314145865233,
+      "pe_rev": 1.184731414586523
+    },
+    {
+      "genus": "Veillonella",
+      "bcd_fwd": 0.0,
+      "bcd_rev": 0.0,
+      "pe_fwd": 0.9678774843462373,
+      "pe_rev": 0.967877484346237
+    },
+    {
+      "genus": "Streptococcus",
+      "bcd_fwd": 0.0,
+      "bcd_rev": 0.0,
+      "pe_fwd": 0.8679328567029249,
+      "pe_rev": 0.8679328567029255
+    },
+    {
+      "genus": "Prevotella_7",
+      "bcd_fwd": 0.0,
+      "bcd_rev": 0.0,
+      "pe_fwd": 0.6951990870569196,
+      "pe_rev": 0.6951990870569196
+    },
+    {
+      "genus": "Granulicatella",
+      "bcd_fwd": 0.0,
+      "bcd_rev": 0.0,
+      "pe_fwd": 0.43127264296923057,
+      "pe_rev": 0.4312726429692306
+    },
+    {
+      "genus": "Leptotrichia",
+      "bcd_fwd": 0.0,
+      "bcd_rev": 0.0,
+      "pe_fwd": 0.33419562723400137,
+      "pe_rev": 0.3341956272340016
+    },
+    {
+      "genus": "Fusobacterium",
+      "bcd_fwd": 0.0,
+      "bcd_rev": 0.0,
+      "pe_fwd": 0.25478018980237405,
+      "pe_rev": 0.2547801898023739
+    }
+  ]
+}
